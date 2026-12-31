@@ -1,18 +1,20 @@
-name: Update activity graph
+name: Refresh public activity and publish profile
 
 on:
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "README.md"
+      - "assets/v5/**"
+      - "site/**"
       - "update_activity.py"
+      - "test_activity.py"
       - ".github/workflows/activity.yml"
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: github-profile-activity
@@ -22,7 +24,11 @@ jobs:
   update:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.build.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,18 +37,48 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate activity graph
+      - name: Check calendar behavior
+        run: python3 -m unittest test_activity
+
+      - name: Fetch and validate the public calendar
         run: python3 update_activity.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: sanwal7887535-bot
 
-      - name: Commit changes
+      - name: Build the interactive page and commit changed activity
+        id: build
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add activity.svg activity-mobile.svg activity-still.svg activity-mobile-still.svg calendar.svg calendar-mobile.svg
+          python3 site/build.py
+          git add README.md site/data.json assets/activity/ activity.svg activity-mobile.svg activity-still.svg activity-mobile-still.svg calendar.svg calendar-mobile.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh activity graph"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: sync the public activity chart and calendar"
             git push origin HEAD:main
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Upload only the standalone profile
+        if: steps.build.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  publish:
+    needs: update
+    if: needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish on GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
