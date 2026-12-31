@@ -26,18 +26,18 @@ I build **AI assistants**, **Odoo modules** and **web apps** that help teams fin
 These animated walkthroughs use sample data. Select a project to open its repository.
 
 <p align="center">
-<a href="https://github.com/sanwal7887535-bot/Employee-Payroll-Management"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/payroll-still.svg"><img src="./assets/v5/payroll.svg" width="414" alt="Employee Payroll Management · Concept demo. Salary, Adjust, Payslip."></picture></a>
-<a href="https://github.com/sanwal7887535-bot/Student-Registration-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/student-still.svg"><img src="./assets/v5/student.svg" width="414" alt="Student Registration System · Java / JDBC. Register, Save, Find."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/Employee-Payroll-Management"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/payroll-still.svg"><img src="./assets/v5/payroll.svg" width="368" alt="Employee Payroll Management · Concept demo. Salary, Adjust, Payslip."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/Student-Registration-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/student-still.svg"><img src="./assets/v5/student.svg" width="368" alt="Student Registration System · Java / JDBC. Register, Save, Find."></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/sanwal7887535-bot/LinkedIn_Post_Automation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/draft-still.svg"><img src="./assets/v5/draft.svg" width="414" alt="LinkedIn Post Automation · Drafting / UI prototype. Topic, Hook, Draft."></picture></a>
-<a href="https://github.com/sanwal7887535-bot/LinkedIn_Automation_Post"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/review-still.svg"><img src="./assets/v5/review.svg" width="414" alt="LinkedIn Automation Post · Review / UI prototype. Preview, Time, Review."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/LinkedIn_Post_Automation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/draft-still.svg"><img src="./assets/v5/draft.svg" width="368" alt="LinkedIn Post Automation · Drafting / UI prototype. Topic, Hook, Draft."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/LinkedIn_Automation_Post"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/review-still.svg"><img src="./assets/v5/review.svg" width="368" alt="LinkedIn Automation Post · Review / UI prototype. Preview, Time, Review."></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/sanwal7887535-bot/NIAI-Course-Project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/recruitment-still.svg"><img src="./assets/v5/recruitment.svg" width="414" alt="AI Recruiting Intelligence · Course project / n8n. Job brief, Résumé, Evidence."></picture></a>
-<a href="https://github.com/sanwal7887535-bot/portfoli"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/website-still.svg"><img src="./assets/v5/website.svg" width="414" alt="Personal Portfolio · Web development. Home, About, Contact."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/NIAI-Course-Project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/recruitment-still.svg"><img src="./assets/v5/recruitment.svg" width="368" alt="AI Recruiting Intelligence · Course project / n8n. Job brief, Résumé, Evidence."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/portfoli"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/website-still.svg"><img src="./assets/v5/website.svg" width="368" alt="Personal Portfolio · Web development. Home, About, Contact."></picture></a>
 </p>
 
 <h2><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="26"></picture> Selected work</h2>
