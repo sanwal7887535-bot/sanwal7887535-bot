@@ -1,82 +1,179 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/crystal-s-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/crystal-s-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/crystal-s-mobile.svg">
+  <img src="./assets/v5/crystal-s.svg" alt="Muhammad Sanwal from Lahore, Pakistan. Full-stack developer working with AI automation and Odoo ERP." width="100%">
+</picture>
+</p>
 
-<img src="header.svg" width="100%" alt="Muhammad Sanwal engineering portfolio"/>
+I build **AI assistants**, **Odoo modules** and **web apps** that help teams find answers in documents, track payments and automate routine work.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=5EEAD4&background=0A0F1C&center=true&vCenter=true&width=900&height=60&lines=Software+Development;AI+Automation+and+Intelligent+Workflows;Odoo+Enterprise+and+ERP+Security;Building+practical+software+solutions" alt="Animated role descriptions"/>
+<p align="center">
+<a href="https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/linkedin-still.svg"><img src="./assets/v5/linkedin.svg" width="134" alt="Connect on LinkedIn"></picture></a>
+&nbsp;
+<a href="https://github.com/sanwal7887535-bot?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/github-still.svg"><img src="./assets/v5/github.svg" width="134" alt="Browse my GitHub repositories"></picture></a>
+</p>
 
-<br/>
+<p align="center"><strong>AegisERP</strong> · FYP Product</p>
 
-<a href="https://github.com/sanwal7887535-bot?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
-<a href="https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://komarev.com/ghpvc/?username=sanwal7887535-bot&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views"/>
+<h2><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg"><img src="./assets/v5/sun.svg" width="26" alt=""></picture> Project demos</h2>
 
-<img src="divider.svg" width="100%" alt=""/>
+<p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg"><img src="./assets/v5/trail.svg" width="100%" alt=""></picture>
+</p>
 
-<img src="banner-about.svg" width="100%" alt="About me"/>
-<br/>
-<img src="about-cards.svg" width="100%" alt="About Muhammad Sanwal"/>
+These animated walkthroughs use sample data. Select a project to open its repository.
 
-<img src="divider.svg" width="100%" alt=""/>
+<p align="center">
+<a href="https://github.com/sanwal7887535-bot/Employee-Payroll-Management"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/payroll-still.svg"><img src="./assets/v5/payroll.svg" width="414" alt="Employee Payroll Management · Concept demo. Salary, Adjust, Payslip."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/Student-Registration-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/student-still.svg"><img src="./assets/v5/student.svg" width="414" alt="Student Registration System · Java / JDBC. Register, Save, Find."></picture></a>
+</p>
 
-<img src="banner-stack.svg" width="100%" alt="Technology stack"/>
-<br/>
-<img src="stack.svg" width="100%" alt="Technology stack: languages, web, databases, enterprise and security"/>
+<p align="center">
+<a href="https://github.com/sanwal7887535-bot/LinkedIn_Post_Automation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/draft-still.svg"><img src="./assets/v5/draft.svg" width="414" alt="LinkedIn Post Automation · Drafting / UI prototype. Topic, Hook, Draft."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/LinkedIn_Automation_Post"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/review-still.svg"><img src="./assets/v5/review.svg" width="414" alt="LinkedIn Automation Post · Review / UI prototype. Preview, Time, Review."></picture></a>
+</p>
 
-<img src="divider.svg" width="100%" alt=""/>
+<p align="center">
+<a href="https://github.com/sanwal7887535-bot/NIAI-Course-Project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/recruitment-still.svg"><img src="./assets/v5/recruitment.svg" width="414" alt="AI Recruiting Intelligence · Course project / n8n. Job brief, Résumé, Evidence."></picture></a>
+<a href="https://github.com/sanwal7887535-bot/portfoli"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/website-still.svg"><img src="./assets/v5/website.svg" width="414" alt="Personal Portfolio · Web development. Home, About, Contact."></picture></a>
+</p>
 
-<img src="banner-projects.svg" width="100%" alt="Selected projects"/>
-<br/>
+<h2><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="26"></picture> Selected work</h2>
 
-<img src="project-aegiserp.svg" width="49%" alt="AegisERP project"/>
-<img src="project-fauri-madad.svg" width="49%" alt="Fauri Madad project"/>
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg">
+  <img src="./assets/v5/trail.svg" alt="" width="100%">
+</picture>
+</p>
 
-<br/>
+<p>
+<a href="https://fauri-madad-ai-emergency-assistant.vercel.app/"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/fauri-madad-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/fauri-madad-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/fauri-madad-mobile.svg">
+  <img src="./assets/v5/fauri-madad.svg" alt="Fauri Madad. Open the Urdu and English voice assistant demo." width="100%">
+</picture></a>
+</p>
 
-<a href="https://github.com/sanwal7887535-bot?tab=repositories"><img src="https://img.shields.io/badge/AEGISERP_REPOSITORIES-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="AegisERP repositories"/></a>
-<a href="https://github.com/sanwal7887535-bot/fauri-madad-ai-emergency-assistant"><img src="https://img.shields.io/badge/FAURI_MADAD_SOURCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Fauri Madad source"/></a>
+Speak or type in Urdu or English and hear the reply. This first-aid prototype is for demonstration only. [Try the demo ↗](https://fauri-madad-ai-emergency-assistant.vercel.app/) · [Code](https://github.com/sanwal7887535-bot/fauri-madad-ai-emergency-assistant)
 
-<img src="divider.svg" width="100%" alt=""/>
+<p>
+<a href="https://github.com/sanwal7887535-bot/ai-rag-chatbot"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/document-ai-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/document-ai-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/document-ai-mobile.svg">
+  <img src="./assets/v5/document-ai.svg" alt="Ask your documents. Open the PDF question answering project on GitHub." width="100%">
+</picture></a>
+</p>
 
-<img src="banner-focus.svg" width="100%" alt="Engineering focus"/>
-<br/>
-<img src="focus-cards.svg" width="100%" alt="Software, AI and automation, enterprise, and security focus areas"/>
-<br/>
-<!-- <img src="pipeline.svg" width="100%" alt="Odoo to AegisERP sensor to Wazuh to detection, alerting and compliance evidence"/> -->
+Ask a question across several PDFs, then check the answer against the cited page. [See the code ↗](https://github.com/sanwal7887535-bot/ai-rag-chatbot)
 
-<img src="divider.svg" width="100%" alt=""/>
+<p>
+<a href="https://github.com/sanwal7887535-bot/Student_Management_Odoo_Module."><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/odoo-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/odoo-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/odoo-mobile.svg">
+  <img src="./assets/v5/odoo.svg" alt="Student management for Odoo 19. Open the module on GitHub." width="100%">
+</picture></a>
+</p>
 
-<img src="banner-stats.svg" width="100%" alt="GitHub analytics"/>
-<br/>
+Teachers record attendance and the accounts team checks fee payments in one student record. [Odoo module ↗](<https://github.com/sanwal7887535-bot/Student_Management_Odoo_Module.>)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanwal7887535-bot&show_icons=true&rank_icon=github&bg_color=0A0F1C&border_color=14B8A6&title_color=5EEAD4&icon_color=14B8A6&text_color=D0D8E4&border_radius=18" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanwal7887535-bot&layout=compact&langs_count=8&bg_color=0A0F1C&border_color=8B5CF6&title_color=C4B5FD&text_color=D0D8E4&border_radius=18" alt="Most used languages"/>
+<p>
+<a href="https://github.com/sanwal7887535-bot/Log-Analyzer-Fault-Tolerant-Server-Log-Processing-Tool"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/log-analyzer-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/log-analyzer-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/log-analyzer-mobile.svg">
+  <img src="./assets/v5/log-analyzer.svg" alt="Server log analyzer. Explore the Python command-line tool on GitHub." width="100%">
+</picture></a>
+</p>
 
-<br/>
+Find slow endpoints and errors in server logs, then export the report as CSV or JSON. [Explore the tool ↗](https://github.com/sanwal7887535-bot/Log-Analyzer-Fault-Tolerant-Server-Log-Processing-Tool)
 
-<img width="70%" src="https://streak-stats.demolab.com?user=sanwal7887535-bot&background=0A0F1C&border=14B8A6&ring=14B8A6&fire=F59E0B&currStreakNum=FFFFFF&currStreakLabel=5EEAD4&sideNums=FFFFFF&sideLabels=D0D8E4&dates=8B9BB4&borderRadius=18" alt="GitHub contribution streak"/>
+<details>
+<summary><b>Engineering notes and project files</b></summary>
 
-<br/><br/>
+- **Student management** links fee records to Odoo Accounting. Teachers manage their assigned classes. [Module roadmap](https://github.com/sanwal7887535-bot/Student_Management_Odoo_Module./blob/main/ROADMAP.md)
+- **Document search** combines BM25 keyword matching with ChromaDB semantic search and merges the rankings. [Retrieval pipeline](https://github.com/sanwal7887535-bot/ai-rag-chatbot/blob/main/rag_pipeline.py) · [Tests](https://github.com/sanwal7887535-bot/ai-rag-chatbot/blob/main/test_rag.py)
+- **Fauri Madad** uses React, TypeScript and Gemini. Speech controls depend on browser support. [Interface screenshots](https://github.com/sanwal7887535-bot/fauri-madad-ai-emergency-assistant/tree/main/ScreenShots)
+- **Log analyzer** flags malformed entries while processing the rest of the file. [Python project](https://github.com/sanwal7887535-bot/Log-Analyzer-Fault-Tolerant-Server-Log-Processing-Tool)
 
-<img width="100%" src="activity.svg" alt="Contribution activity graph"/>
-<img src="divider.svg" width="100%" alt=""/>
+</details>
 
-<img src="banner-education.svg" width="100%" alt="Education and achievements"/>
-<br/>
-<img src="education.svg" width="100%" alt="BS Information Technology, University of the Punjab, with academic highlights"/>
+<details>
+<summary><b>Earlier projects and coursework</b></summary>
 
-<img src="divider.svg" width="100%" alt=""/>
+- [Automation](https://github.com/sanwal7887535-bot/Automation) · HTML interface
+- [Akhuwat registration](https://github.com/sanwal7887535-bot/Akhuwat-Registrations-form) · Test form
+- [Rock, paper, scissors](https://github.com/sanwal7887535-bot/First_Mini_JavaScript-Project) · JavaScript game
+- [AI and machine learning](https://github.com/sanwal7887535-bot/NIAI-AI-ML-Course) · NIAI coursework
 
-<img src="banner-connect.svg" width="100%" alt="Let's connect"/>
-<br/>
-<img src="connect-card.svg" width="100%" alt="Open to software, AI, and enterprise engineering opportunities"/>
+</details>
 
-<br/>
+<h2><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="26"></picture> My toolkit</h2>
 
-<a href="https://github.com/sanwal7887535-bot"><img src="https://img.shields.io/badge/GITHUB-0A0F1C?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0F1C&color=14B8A6" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg">
+  <img src="./assets/v5/trail.svg" alt="" width="100%">
+</picture>
+</p>
 
-<br/><br/>
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/toolkit-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/toolkit-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/toolkit-mobile.svg">
+  <img src="./assets/v5/toolkit.svg" alt="Python, React, Odoo, PostgreSQL, n8n and Docker" width="100%">
+</picture>
+</p>
 
-<img src="footer.svg" width="100%" alt="Build with Purpose"/>
+I’m Muhammad Sanwal, a BS Information Technology student at the University of the Punjab in Lahore.
 
-</div>
+<p>
+<a href="https://github.com/sanwal7887535-bot?tab=overview#js-contribution-activity-description"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg">
+  <source media="(max-width: 640px)" srcset="./activity-mobile.svg">
+  <img src="./activity.svg" width="100%" alt="My monthly GitHub contributions. Open GitHub for the current activity.">
+</picture></a>
+</p>
+
+<details>
+<summary><b>Daily contribution calendar</b></summary>
+
+<p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./calendar-mobile.svg">
+  <img src="./calendar.svg" width="100%" alt="Daily contributions by month. Darker orange indicates more activity.">
+</picture>
+</p>
+
+The number beside each month is its total. Darker days have more contributions. [View daily counts on GitHub](https://github.com/sanwal7887535-bot?tab=overview#js-contribution-activity-description).
+
+</details>
+
+<h2><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="26"></picture> Have a project in mind?</h2>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg">
+  <img src="./assets/v5/trail.svg" alt="" width="100%">
+</picture>
+</p>
+
+Tell me which task takes the most time and what tools you use today. We can start with one workflow and a working prototype.
+
+<p>
+<a href="https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/contact-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/contact-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v5/contact-mobile.svg">
+  <img src="./assets/v5/contact.svg" alt="Discuss your project with Muhammad Sanwal on LinkedIn." width="100%">
+</picture></a>
+</p>
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/) · [All repositories](https://github.com/sanwal7887535-bot?tab=repositories)
