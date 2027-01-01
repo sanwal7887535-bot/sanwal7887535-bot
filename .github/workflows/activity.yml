@@ -1,4 +1,4 @@
-name: Refresh public activity and publish profile
+name: Refresh README contribution calendar
 
 on:
   schedule:
@@ -9,7 +9,6 @@ on:
     paths:
       - "README.md"
       - "assets/v5/**"
-      - "site/**"
       - "update_activity.py"
       - "test_activity.py"
       - ".github/workflows/activity.yml"
@@ -27,8 +26,6 @@ jobs:
     timeout-minutes: 6
     permissions:
       contents: write
-    outputs:
-      deploy: ${{ steps.build.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,39 +43,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: sanwal7887535-bot
 
-      - name: Build the interactive page and commit changed activity
-        id: build
+      - name: Commit changed README data
         run: |
-          python3 site/build.py
-          git add README.md site/data.json assets/activity/ activity.svg activity-mobile.svg activity-still.svg activity-mobile-still.svg calendar.svg calendar-mobile.svg
+          git add README.md assets/activity/ activity.svg activity-mobile.svg activity-still.svg activity-mobile-still.svg calendar.svg calendar-mobile.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "chore: sync the public activity chart and calendar"
+            git commit -m "chore: refresh the inline contribution calendar"
             git push origin HEAD:main
-            echo "deploy=true" >> "$GITHUB_OUTPUT"
-          elif [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
-            echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
-
-      - name: Upload only the standalone profile
-        if: steps.build.outputs.deploy == 'true'
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: _site
-
-  publish:
-    needs: update
-    if: needs.update.outputs.deploy == 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Publish on GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4

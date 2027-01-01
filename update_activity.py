@@ -255,7 +255,7 @@ def trend(days, mobile=False, animated=True):
     add(text(left+21,fy,f'<tspan font-weight="700">{active}</tspan> active day'+('' if active==1 else 's'),13 if mobile else 14))
     if peak and not mobile:
         add(text(left+145,fy,f'Peak month  <tspan font-weight="700">{months[best]:%B}</tspan>',14,'#643821'))
-    add(text(w-left,fy,'Explore activity ↗',13 if mobile else 14,'#a33600',650,'end'))
+    add(text(w-left,fy,'Daily calendar ↓',13 if mobile else 14,'#a33600',650,'end'))
     add('</svg>')
     return "".join(out)
 
@@ -337,13 +337,13 @@ def save(days, root=ROOT):
         _,sep2,after=body.partition('<!-- activity:end -->')
         if not sep1 or not sep2 or sep1 in body or sep2 in after:
             raise ValueError('Expected a single activity section. Keeping the previous data.')
-        rows=['<p>', '<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity"><picture>'
+        rows=['<details>', '<summary align="center"><picture>'
               f'<source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="{link("activity-mobile-still.svg")}">'
               f'<source media="(prefers-reduced-motion: reduce)" srcset="{link("activity-still.svg")}">'
               f'<source media="(max-width: 640px)" srcset="{link("activity-mobile.svg")}">'
-              f'<img width="100%" src="{link("activity.svg")}" alt="{sum(totals)} GitHub contributions · {period_label(days)}. Explore the interactive graph and calendar.">'
-              '</picture></a>', '</p>', '', '<details>', '<summary><b>Daily contribution calendar</b></summary>', '',
-              'Choose a month for daily counts, or [open the interactive calendar ↗](https://sanwal7887535-bot.github.io/sanwal7887535-bot/#calendar).', '']
+              f'<img width="94%" src="{link("activity.svg")}" alt="{sum(totals)} GitHub contributions · {period_label(days)}. Open the daily calendar.">'
+              '</picture></summary>', '',
+              '**Daily contribution calendar** · Select a month to see the daily totals.', '']
         for month,total in reversed(list(zip(months,totals))):
             grid,bars=month_cards(days,month,total)
             key=f'assets/activity/{month:%m}'
@@ -351,8 +351,8 @@ def save(days, root=ROOT):
             outputs[key+'-days.svg']=bars
             alt=', '.join(f'{d:%b} {d.day} · {n}' for d,n in sorted(days.items()) if n and d.replace(day=1)==month)
             rows.extend(['<details>',f'<summary><b>{month:%B %Y}</b> · {total} contribution'+('' if total==1 else 's')+'</summary>',
-                         '',f'<p align="center"><img width="356" align="top" src="{link(key+".svg")}" alt="{month:%B %Y} calendar"> '
-                         f'<img width="356" align="top" src="{link(key+"-days.svg")}" alt="{alt or "No contributions recorded"}"></p>',
+                         '',f'<p align="center"><picture><img width="356" align="top" src="{link(key+".svg")}" alt="{month:%B %Y} calendar"></picture> '
+                         f'<picture><img width="356" align="top" src="{link(key+"-days.svg")}" alt="{alt or "No contributions recorded"}"></picture></p>',
                          '', '</details>', ''])
         rows.extend(['<details>','<summary>View all 12 months together</summary>', '',
                      '<picture>', f'<source media="(max-width: 640px)" srcset="{link("calendar-mobile.svg")}">',
@@ -371,7 +371,7 @@ def save(days, root=ROOT):
             'months':[{'year':m.year, 'month':m.month,
                        'counts':[days[d] for d in sorted(days) if d.replace(day=1)==m]}
                       for m in months]}
-    (root/'site'/'data.json').write_bytes((json.dumps(report,indent=2)+'\n').encode())
+    (root/'assets'/'activity'/'data.json').write_bytes((json.dumps(report,indent=2)+'\n').encode())
     (root/'README.md').write_bytes(updated.encode('utf-8'))
 
 

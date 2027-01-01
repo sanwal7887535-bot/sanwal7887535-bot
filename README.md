@@ -1,67 +1,114 @@
 <p>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/crystal-s-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/crystal-s-still.svg">
   <source media="(max-width: 640px)" srcset="./assets/v5/crystal-s-mobile.svg">
   <img src="./assets/v5/crystal-s.svg" alt="Muhammad Sanwal from Lahore, Pakistan. Full-stack developer working with AI automation and Odoo ERP." width="100%">
-</picture></a>
+</picture>
 </p>
 
 I build **AI assistants**, **Odoo modules** and **web apps** that help teams find answers in documents, track payments and automate routine work.
 
 <p align="center">
-<a href="https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/linkedin-still.svg"><img src="./assets/v5/linkedin.svg" width="132" alt="Connect on LinkedIn"></picture></a>
+<a href="#contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/linkedin-still.svg"><img src="./assets/v5/linkedin.svg" width="132" alt="LinkedIn contact details"></picture></a>
 &nbsp;
 <a href="https://github.com/sanwal7887535-bot?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/github-still.svg"><img src="./assets/v5/github.svg" width="132" alt="Browse my GitHub repositories"></picture></a>
-&nbsp;
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/"><img src="./assets/v5/interactive.svg" width="168" alt="Interactive profile  ↗"></a>
 </p>
 
 <p align="center"><strong>AegisERP</strong> &nbsp;<img align="middle" src="./assets/v5/fyp.svg" width="102" alt="FYP Product"></p>
 
+<a name="all"></a>
 <h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg"><img src="./assets/v5/sun.svg" width="25" align="middle" alt=""></picture> Project demos<br>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg"><img src="./assets/v5/trail.svg" width="100%" alt=""></picture></h3>
 
-These demos use sample data. Choose a category to try the steps or select a card to see its code.
+Choose a category to jump to its demos. Tap a pair of cards to see each step with sample data.
 
 <p>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#all"><img src="./assets/v5/filter-all.svg" width="50" alt="All 6"></a>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#business"><img src="./assets/v5/filter-business.svg" width="70" alt="Business"></a>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#social"><img src="./assets/v5/filter-social.svg" width="69" alt="LinkedIn"></a>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#web"><img src="./assets/v5/filter-web.svg" width="72" alt="AI &amp; web"></a>
+<a href="#all"><img src="./assets/v5/filter-all.svg" width="50" alt="All 6"></a>
+<a href="#business"><img src="./assets/v5/filter-business.svg" width="70" alt="Business"></a>
+<a href="#social"><img src="./assets/v5/filter-social.svg" width="69" alt="LinkedIn"></a>
+<a href="#web"><img src="./assets/v5/filter-web.svg" width="72" alt="AI &amp; web"></a>
 </p>
 
-<p align="center">
-<a href="https://github.com/sanwal7887535-bot/Employee-Payroll-Management"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/payroll-still.svg"><img src="./assets/v5/payroll.svg" width="366" alt="Employee Payroll Management · Concept demo. Salary, Adjust, Payslip."></picture></a>
-&thinsp;
-<a href="https://github.com/sanwal7887535-bot/Student-Registration-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/student-still.svg"><img src="./assets/v5/student.svg" width="366" alt="Student Registration System · Java / JDBC. Register, Save, Find."></picture></a>
-</p>
+<a name="business"></a>
+<details>
+<summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/payroll-still.svg"><img width="355" src="./assets/v5/payroll.svg" alt="Employee Payroll Management · Salary, Adjust, Payslip"></picture> &thinsp; <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/student-still.svg"><img width="355" src="./assets/v5/student.svg" alt="Student Registration System · Register, Save, Find"></picture></summary>
+
+<p align="center"><b>Employee Payroll Management</b> · <a href="https://github.com/sanwal7887535-bot/Employee-Payroll-Management">Code on GitHub ↗</a></p>
 
 <p align="center">
-<a href="https://github.com/sanwal7887535-bot/LinkedIn_Post_Automation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/draft-still.svg"><img src="./assets/v5/draft.svg" width="366" alt="LinkedIn Post Automation · Drafting / UI prototype. Topic, Hook, Draft."></picture></a>
-&thinsp;
-<a href="https://github.com/sanwal7887535-bot/LinkedIn_Automation_Post"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/review-still.svg"><img src="./assets/v5/review.svg" width="366" alt="LinkedIn Automation Post · Review / UI prototype. Preview, Time, Review."></picture></a>
+<picture><img width="233" src="./assets/v5/steps/payroll-1.svg" alt="Employee Payroll Management · 1. Salary"></picture>
+<picture><img width="233" src="./assets/v5/steps/payroll-2.svg" alt="Employee Payroll Management · 2. Adjust"></picture>
+<picture><img width="233" src="./assets/v5/steps/payroll-3.svg" alt="Employee Payroll Management · 3. Payslip"></picture>
 </p>
 
+<p align="center"><b>Student Registration System</b> · <a href="https://github.com/sanwal7887535-bot/Student-Registration-System">Code on GitHub ↗</a></p>
+
 <p align="center">
-<a href="https://github.com/sanwal7887535-bot/NIAI-Course-Project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/recruitment-still.svg"><img src="./assets/v5/recruitment.svg" width="366" alt="AI Recruiting Intelligence · Course project / n8n. Job brief, Résumé, Evidence."></picture></a>
-&thinsp;
-<a href="https://github.com/sanwal7887535-bot/portfoli"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/website-still.svg"><img src="./assets/v5/website.svg" width="366" alt="Personal Portfolio · Web development. Home, About, Contact."></picture></a>
+<picture><img width="233" src="./assets/v5/steps/student-1.svg" alt="Student Registration System · 1. Register"></picture>
+<picture><img width="233" src="./assets/v5/steps/student-2.svg" alt="Student Registration System · 2. Save"></picture>
+<picture><img width="233" src="./assets/v5/steps/student-3.svg" alt="Student Registration System · 3. Find"></picture>
 </p>
+
+</details>
+
+<a name="social"></a>
+<details>
+<summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/draft-still.svg"><img width="355" src="./assets/v5/draft.svg" alt="LinkedIn Post Automation · Topic, Hook, Draft"></picture> &thinsp; <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/review-still.svg"><img width="355" src="./assets/v5/review.svg" alt="LinkedIn Automation Post · Preview, Time, Review"></picture></summary>
+
+<p align="center"><b>LinkedIn Post Automation</b> · <a href="https://github.com/sanwal7887535-bot/LinkedIn_Post_Automation">Code on GitHub ↗</a></p>
+
+<p align="center">
+<picture><img width="233" src="./assets/v5/steps/draft-1.svg" alt="LinkedIn Post Automation · 1. Topic"></picture>
+<picture><img width="233" src="./assets/v5/steps/draft-2.svg" alt="LinkedIn Post Automation · 2. Hook"></picture>
+<picture><img width="233" src="./assets/v5/steps/draft-3.svg" alt="LinkedIn Post Automation · 3. Draft"></picture>
+</p>
+
+<p align="center"><b>LinkedIn Automation Post</b> · <a href="https://github.com/sanwal7887535-bot/LinkedIn_Automation_Post">Code on GitHub ↗</a></p>
+
+<p align="center">
+<picture><img width="233" src="./assets/v5/steps/review-1.svg" alt="LinkedIn Automation Post · 1. Preview"></picture>
+<picture><img width="233" src="./assets/v5/steps/review-2.svg" alt="LinkedIn Automation Post · 2. Time"></picture>
+<picture><img width="233" src="./assets/v5/steps/review-3.svg" alt="LinkedIn Automation Post · 3. Review"></picture>
+</p>
+
+</details>
+
+<a name="web"></a>
+<details>
+<summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/recruitment-still.svg"><img width="355" src="./assets/v5/recruitment.svg" alt="AI Recruiting Intelligence · Job brief, Résumé, Evidence"></picture> &thinsp; <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/website-still.svg"><img width="355" src="./assets/v5/website.svg" alt="Personal Portfolio · Home, About, Contact"></picture></summary>
+
+<p align="center"><b>AI Recruiting Intelligence</b> · <a href="https://github.com/sanwal7887535-bot/NIAI-Course-Project">Code on GitHub ↗</a></p>
+
+<p align="center">
+<picture><img width="233" src="./assets/v5/steps/recruitment-1.svg" alt="AI Recruiting Intelligence · 1. Job brief"></picture>
+<picture><img width="233" src="./assets/v5/steps/recruitment-2.svg" alt="AI Recruiting Intelligence · 2. Résumé"></picture>
+<picture><img width="233" src="./assets/v5/steps/recruitment-3.svg" alt="AI Recruiting Intelligence · 3. Evidence"></picture>
+</p>
+
+<p align="center"><b>Personal Portfolio</b> · <a href="https://github.com/sanwal7887535-bot/portfoli">Code on GitHub ↗</a></p>
+
+<p align="center">
+<picture><img width="233" src="./assets/v5/steps/website-1.svg" alt="Personal Portfolio · 1. Home"></picture>
+<picture><img width="233" src="./assets/v5/steps/website-2.svg" alt="Personal Portfolio · 2. About"></picture>
+<picture><img width="233" src="./assets/v5/steps/website-3.svg" alt="Personal Portfolio · 3. Contact"></picture>
+</p>
+
+</details>
 
 <h3><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="25" align="middle"></picture> Selected work<br>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg"><img src="./assets/v5/trail.svg" alt="" width="100%"></picture></h3>
 
 <p>
-<a href="https://fauri-madad-ai-emergency-assistant.vercel.app/"><picture>
+<a href="https://github.com/sanwal7887535-bot/fauri-madad-ai-emergency-assistant"><picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/fauri-madad-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/fauri-madad-still.svg">
   <source media="(max-width: 640px)" srcset="./assets/v5/fauri-madad-mobile.svg">
-  <img src="./assets/v5/fauri-madad.svg" alt="Fauri Madad. Open the Urdu and English voice assistant demo." width="100%">
+  <img src="./assets/v5/fauri-madad.svg" alt="Fauri Madad. Voice assistant for Urdu and English." width="100%">
 </picture></a>
 </p>
 
-Speak or type in Urdu or English and hear the reply. This first-aid prototype is for demonstration only. [Try the demo ↗](https://fauri-madad-ai-emergency-assistant.vercel.app/) · [Code](https://github.com/sanwal7887535-bot/fauri-madad-ai-emergency-assistant)
+Speak or type in Urdu or English and hear the reply. This first-aid prototype is for demonstration only. [Code on GitHub](https://github.com/sanwal7887535-bot/fauri-madad-ai-emergency-assistant)
 
 <p>
 <a href="https://github.com/sanwal7887535-bot/ai-rag-chatbot"><picture>
@@ -139,96 +186,92 @@ I’m Muhammad Sanwal, a BS Information Technology student at the University of 
 
 <!-- activity:start -->
 
-<p>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg?v=301b6876dca1"><source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg?v=5971a75f95f5"><source media="(max-width: 640px)" srcset="./activity-mobile.svg?v=8a1c473058b1"><img width="100%" src="./activity.svg?v=375b99afd4e9" alt="133 GitHub contributions · Feb 1, 2026 – Jan 2, 2027. Explore the interactive graph and calendar."></picture></a>
-</p>
-
 <details>
-<summary><b>Daily contribution calendar</b></summary>
+<summary align="center"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg?v=4b2491dc04db"><source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg?v=78da23d5fc97"><source media="(max-width: 640px)" srcset="./activity-mobile.svg?v=a0c036afa75b"><img width="94%" src="./activity.svg?v=03ccecbd8ceb" alt="133 GitHub contributions · Feb 1, 2026 – Jan 2, 2027. Open the daily calendar."></picture></summary>
 
-Choose a month for daily counts, or [open the interactive calendar ↗](https://sanwal7887535-bot.github.io/sanwal7887535-bot/#calendar).
+**Daily contribution calendar** · Select a month to see the daily totals.
 
 <details>
 <summary><b>January 2027</b> · 0 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/01.svg?v=54566cb7d4d5" alt="January 2027 calendar"> <img width="356" align="top" src="./assets/activity/01-days.svg?v=e04c5fd88171" alt="No contributions recorded"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/01.svg?v=54566cb7d4d5" alt="January 2027 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/01-days.svg?v=e04c5fd88171" alt="No contributions recorded"></picture></p>
 
 </details>
 
 <details>
 <summary><b>December 2026</b> · 4 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/12.svg?v=e0eed2692fc3" alt="December 2026 calendar"> <img width="356" align="top" src="./assets/activity/12-days.svg?v=4891a44af4af" alt="Dec 31 · 4"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/12.svg?v=e0eed2692fc3" alt="December 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/12-days.svg?v=4891a44af4af" alt="Dec 31 · 4"></picture></p>
 
 </details>
 
 <details>
 <summary><b>November 2026</b> · 11 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/11.svg?v=c301a38e5650" alt="November 2026 calendar"> <img width="356" align="top" src="./assets/activity/11-days.svg?v=6e6fb2161682" alt="Nov 8 · 1, Nov 10 · 2, Nov 15 · 5, Nov 23 · 2, Nov 24 · 1"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/11.svg?v=c301a38e5650" alt="November 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/11-days.svg?v=6e6fb2161682" alt="Nov 8 · 1, Nov 10 · 2, Nov 15 · 5, Nov 23 · 2, Nov 24 · 1"></picture></p>
 
 </details>
 
 <details>
 <summary><b>October 2026</b> · 36 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/10.svg?v=5a1f1cf7bad8" alt="October 2026 calendar"> <img width="356" align="top" src="./assets/activity/10-days.svg?v=4304c328bc10" alt="Oct 5 · 1, Oct 8 · 3, Oct 9 · 3, Oct 10 · 20, Oct 11 · 8, Oct 22 · 1"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/10.svg?v=5a1f1cf7bad8" alt="October 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/10-days.svg?v=4304c328bc10" alt="Oct 5 · 1, Oct 8 · 3, Oct 9 · 3, Oct 10 · 20, Oct 11 · 8, Oct 22 · 1"></picture></p>
 
 </details>
 
 <details>
 <summary><b>September 2026</b> · 6 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/09.svg?v=9ab837b24ec0" alt="September 2026 calendar"> <img width="356" align="top" src="./assets/activity/09-days.svg?v=741c9f12fd67" alt="Sep 3 · 2, Sep 8 · 4"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/09.svg?v=9ab837b24ec0" alt="September 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/09-days.svg?v=741c9f12fd67" alt="Sep 3 · 2, Sep 8 · 4"></picture></p>
 
 </details>
 
 <details>
 <summary><b>August 2026</b> · 1 contribution</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/08.svg?v=c53507fd5e33" alt="August 2026 calendar"> <img width="356" align="top" src="./assets/activity/08-days.svg?v=a97d55fd8644" alt="Aug 23 · 1"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/08.svg?v=c53507fd5e33" alt="August 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/08-days.svg?v=a97d55fd8644" alt="Aug 23 · 1"></picture></p>
 
 </details>
 
 <details>
 <summary><b>July 2026</b> · 37 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/07.svg?v=f100abbac725" alt="July 2026 calendar"> <img width="356" align="top" src="./assets/activity/07-days.svg?v=84654ba2eab6" alt="Jul 27 · 37"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/07.svg?v=f100abbac725" alt="July 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/07-days.svg?v=84654ba2eab6" alt="Jul 27 · 37"></picture></p>
 
 </details>
 
 <details>
 <summary><b>June 2026</b> · 0 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/06.svg?v=2830d1bd25d1" alt="June 2026 calendar"> <img width="356" align="top" src="./assets/activity/06-days.svg?v=3e8282acfa7f" alt="No contributions recorded"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/06.svg?v=2830d1bd25d1" alt="June 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/06-days.svg?v=3e8282acfa7f" alt="No contributions recorded"></picture></p>
 
 </details>
 
 <details>
 <summary><b>May 2026</b> · 18 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/05.svg?v=a416863f8159" alt="May 2026 calendar"> <img width="356" align="top" src="./assets/activity/05-days.svg?v=d169981528fd" alt="May 19 · 10, May 20 · 1, May 24 · 1, May 25 · 6"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/05.svg?v=a416863f8159" alt="May 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/05-days.svg?v=d169981528fd" alt="May 19 · 10, May 20 · 1, May 24 · 1, May 25 · 6"></picture></p>
 
 </details>
 
 <details>
 <summary><b>April 2026</b> · 17 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/04.svg?v=07142c09ea1e" alt="April 2026 calendar"> <img width="356" align="top" src="./assets/activity/04-days.svg?v=1f8aa86efeda" alt="Apr 11 · 17"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/04.svg?v=07142c09ea1e" alt="April 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/04-days.svg?v=1f8aa86efeda" alt="Apr 11 · 17"></picture></p>
 
 </details>
 
 <details>
 <summary><b>March 2026</b> · 3 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/03.svg?v=2f824486fc3a" alt="March 2026 calendar"> <img width="356" align="top" src="./assets/activity/03-days.svg?v=a644e5aecf6d" alt="Mar 4 · 1, Mar 5 · 1, Mar 6 · 1"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/03.svg?v=2f824486fc3a" alt="March 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/03-days.svg?v=a644e5aecf6d" alt="Mar 4 · 1, Mar 5 · 1, Mar 6 · 1"></picture></p>
 
 </details>
 
 <details>
 <summary><b>February 2026</b> · 0 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/02.svg?v=f2952e8175e9" alt="February 2026 calendar"> <img width="356" align="top" src="./assets/activity/02-days.svg?v=786987a7e839" alt="No contributions recorded"></p>
+<p align="center"><picture><img width="356" align="top" src="./assets/activity/02.svg?v=f2952e8175e9" alt="February 2026 calendar"></picture> <picture><img width="356" align="top" src="./assets/activity/02-days.svg?v=786987a7e839" alt="No contributions recorded"></picture></p>
 
 </details>
 
@@ -246,20 +289,19 @@ Choose a month for daily counts, or [open the interactive calendar ↗](https://
 
 <!-- activity:end -->
 
-[Explore by month ↗](https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity) · [View on GitHub](https://github.com/sanwal7887535-bot?tab=overview#js-contribution-activity-description)
-
+<a name="contact"></a>
 <h3><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="25" align="middle"></picture> Have a project in mind?<br>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg"><img src="./assets/v5/trail.svg" alt="" width="100%"></picture></h3>
 
 Tell me which task takes the most time and what tools you use today. We can start with one workflow and a working prototype.
 
 <p>
-<a href="https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/contact-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/contact-still.svg">
   <source media="(max-width: 640px)" srcset="./assets/v5/contact-mobile.svg">
-  <img src="./assets/v5/contact.svg" alt="Discuss your project with Muhammad Sanwal on LinkedIn." width="100%">
-</picture></a>
+  <img src="./assets/v5/contact.svg" alt="Discuss your project with Muhammad Sanwal. LinkedIn handle below." width="100%">
+</picture>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-sanwal-4420a02b9/) · [All repositories](https://github.com/sanwal7887535-bot?tab=repositories)
+**LinkedIn** · `muhammad-sanwal-4420a02b9`

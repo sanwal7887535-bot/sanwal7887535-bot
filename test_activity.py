@@ -17,7 +17,6 @@ class ActivityTest(unittest.TestCase):
             history = {start + timedelta(days=i): 0 for i in range((end-start).days+1)}
             with tempfile.TemporaryDirectory() as directory:
                 root = Path(directory)
-                (root / "site").mkdir()
                 md = root / "README.md"
                 md.write_bytes(b"Before\n<!-- activity:start -->\n<!-- activity:end -->\nAfter\n")
                 save(history, root)
@@ -27,11 +26,14 @@ class ActivityTest(unittest.TestCase):
                 save(history, root)
                 output = md.read_bytes()
                 self.assertNotEqual(output, empty)
+                self.assertNotIn(b'href=', output)
+                self.assertEqual(output.count(b'<details>'), 14)
+                self.assertIn(b'<summary align="center"><picture>', output)
                 self.assertTrue(output.startswith(b"Before\n"))
                 self.assertTrue(output.endswith(b"After\n"))
                 save(history, root)
                 self.assertEqual(md.read_bytes(), output)
-                data = json.loads((root / "site/data.json").read_bytes())
+                data = json.loads((root / "assets/activity/data.json").read_bytes())
                 self.assertEqual(len(data["months"]), 12)
                 self.assertEqual(data["total"], 44)
                 self.assertEqual([n for m in data["months"] for n in m["counts"]], list(history.values()))
