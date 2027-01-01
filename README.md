@@ -140,13 +140,20 @@ I’m Muhammad Sanwal, a BS Information Technology student at the University of 
 <!-- activity:start -->
 
 <p>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg?v=d4e948fefc36"><source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg?v=3aa2ac9d8cf9"><source media="(max-width: 640px)" srcset="./activity-mobile.svg?v=735060eb87fe"><img width="100%" src="./activity.svg?v=39802b027c1a" alt="133 GitHub contributions · Jan 1 – Dec 31, 2026. Explore the interactive graph and calendar."></picture></a>
+<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg?v=35a9ed0cf4ed"><source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg?v=b6c901906de3"><source media="(max-width: 640px)" srcset="./activity-mobile.svg?v=fc32d454ae7f"><img width="100%" src="./activity.svg?v=6f3644695146" alt="133 GitHub contributions · Feb 1, 2026 – Jan 1, 2027. Explore the interactive graph and calendar."></picture></a>
 </p>
 
 <details>
 <summary><b>Daily contribution calendar</b></summary>
 
 Choose a month for daily counts, or [open the interactive calendar ↗](https://sanwal7887535-bot.github.io/sanwal7887535-bot/#calendar).
+
+<details>
+<summary><b>January 2027</b> · 0 contributions</summary>
+
+<p align="center"><img width="356" align="top" src="./assets/activity/01.svg?v=a76f28342cf0" alt="January 2027 calendar"> <img width="356" align="top" src="./assets/activity/01-days.svg?v=e04c5fd88171" alt="No contributions recorded"></p>
+
+</details>
 
 <details>
 <summary><b>December 2026</b> · 4 contributions</summary>
@@ -226,18 +233,11 @@ Choose a month for daily counts, or [open the interactive calendar ↗](https://
 </details>
 
 <details>
-<summary><b>January 2026</b> · 0 contributions</summary>
-
-<p align="center"><img width="356" align="top" src="./assets/activity/01.svg?v=3fe9fae01dfc" alt="January 2026 calendar"> <img width="356" align="top" src="./assets/activity/01-days.svg?v=f61f897596bb" alt="No contributions recorded"></p>
-
-</details>
-
-<details>
 <summary>View all 12 months together</summary>
 
 <picture>
-<source media="(max-width: 640px)" srcset="./calendar-mobile.svg?v=7b23d0a66a15">
-<img src="./calendar.svg?v=d06b2bd46e5d" width="100%" alt="Daily contributions over 12 months. Darker orange indicates more contributions.">
+<source media="(max-width: 640px)" srcset="./calendar-mobile.svg?v=547cd71d06c8">
+<img src="./calendar.svg?v=423f49e9ccbe" width="100%" alt="Daily contributions over 12 months. Darker orange indicates more contributions.">
 </picture>
 
 </details>
