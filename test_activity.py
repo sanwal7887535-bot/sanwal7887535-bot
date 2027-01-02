@@ -1,5 +1,6 @@
-"""Regression checks for the public README and Pages calendar. Runs offline."""
+"""Regression checks for the public profile and its inline calendar. Runs offline."""
 import json
+import re
 import tempfile
 import unittest
 from datetime import date, timedelta
@@ -9,6 +10,18 @@ from update_activity import first_month, save, validate
 
 
 class ActivityTest(unittest.TestCase):
+    def test_readme_navigation(self):
+        md = Path(__file__).with_name("README.md").read_text(encoding="utf-8")
+        # GitHub prefixes user-provided anchor names when it renders the profile.
+        targets = re.findall(r'<a name="([^"]+)"', md)
+        buttons = re.findall(r'href="#([^"]+)"', md)
+        self.assertEqual(len(buttons), 5)
+        self.assertCountEqual(buttons, ["user-content-" + name for name in targets])
+        for url in re.findall(r'(?:href="|\]\(<?)([^">)]+)', md):
+            self.assertTrue(url.startswith(("#", "https://github.com/sanwal7887535-bot/"))
+                            or url == "https://github.com/sanwal7887535-bot?tab=repositories", url)
+        self.assertEqual(md.count("assets/v5/steps/"), 18)
+
     def test_dates_and_views(self):
         for end, start in [(date(2027, 1, 1), date(2026, 2, 1)),
                            (date(2028, 2, 29), date(2027, 3, 1)),
