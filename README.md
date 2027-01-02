@@ -17,7 +17,7 @@ I build **AI assistants**, **Odoo modules** and **web apps** that help teams fin
 
 <p align="center"><strong>AegisERP</strong> &nbsp;<img align="middle" src="./assets/v5/fyp.svg" width="102" alt="FYP Product"></p>
 
-<a name="all"></a>
+<p><a name="all"></a><br><br></p>
 
 <h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg"><img src="./assets/v5/sun.svg" width="25" align="middle" alt=""></picture> Project demos<br>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg"><img src="./assets/v5/trail.svg" width="100%" alt=""></picture></h3>
@@ -31,8 +31,7 @@ Choose a category, then tap either card to see both demos step by step. The exam
 <a href="#user-content-web"><img src="./assets/v5/filter-web.svg" width="72" alt="AI &amp; web"></a>
 </p>
 
-<a name="business"></a>
-<p align="center"><sub><b>Business</b></sub></p>
+<p align="center"><a name="business"></a><br><sub><b>Business</b></sub></p>
 
 <details>
 <summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/payroll-still.svg"><img width="355" src="./assets/v5/payroll.svg" alt="Employee Payroll Management · Salary, Adjust, Payslip"></picture> &thinsp; <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/student-still.svg"><img width="355" src="./assets/v5/student.svg" alt="Student Registration System · Register, Save, Find"></picture></summary>
@@ -55,8 +54,7 @@ Choose a category, then tap either card to see both demos step by step. The exam
 
 </details>
 
-<a name="social"></a>
-<p align="center"><sub><b>LinkedIn</b></sub></p>
+<p align="center"><a name="social"></a><br><sub><b>LinkedIn</b></sub></p>
 
 <details>
 <summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/draft-still.svg"><img width="355" src="./assets/v5/draft.svg" alt="LinkedIn Post Automation · Topic, Hook, Draft"></picture> &thinsp; <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/review-still.svg"><img width="355" src="./assets/v5/review.svg" alt="LinkedIn Automation Post · Preview, Time, Review"></picture></summary>
@@ -79,8 +77,7 @@ Choose a category, then tap either card to see both demos step by step. The exam
 
 </details>
 
-<a name="web"></a>
-<p align="center"><sub><b>AI &amp; web</b></sub></p>
+<p align="center"><a name="web"></a><br><sub><b>AI &amp; web</b></sub></p>
 
 <details>
 <summary align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/recruitment-still.svg"><img width="355" src="./assets/v5/recruitment.svg" alt="AI Recruiting Intelligence · Job brief, Résumé, Evidence"></picture> &thinsp; <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/website-still.svg"><img width="355" src="./assets/v5/website.svg" alt="Personal Portfolio · Home, About, Contact"></picture></summary>
@@ -296,20 +293,21 @@ I’m Muhammad Sanwal, a BS Information Technology student at the University of 
 
 <!-- activity:end -->
 
-<a name="contact"></a>
+<p><a name="contact"></a><br><br></p>
 
 <h3><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/sun-still.svg">  <img src="./assets/v5/sun.svg" alt="" width="25" align="middle"></picture> Have a project in mind?<br>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/trail-still.svg"><img src="./assets/v5/trail.svg" alt="" width="100%"></picture></h3>
 
 Tell me which task takes the most time and what tools you use today. We can start with one workflow and a working prototype.
 
-<p>
-<picture>
+<details>
+<summary align="center"><picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/v5/contact-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v5/contact-still.svg">
   <source media="(max-width: 640px)" srcset="./assets/v5/contact-mobile.svg">
-  <img src="./assets/v5/contact.svg" alt="Discuss your project with Muhammad Sanwal. LinkedIn handle below." width="100%">
-</picture>
-</p>
+  <img src="./assets/v5/contact.svg" alt="Discuss your project with Muhammad Sanwal. Show LinkedIn contact details." width="94%">
+</picture></summary>
 
 **LinkedIn** · `muhammad-sanwal-4420a02b9`
+
+</details>
