@@ -140,7 +140,7 @@ I’m Muhammad Sanwal, a BS Information Technology student at the University of 
 <!-- activity:start -->
 
 <p>
-<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg?v=35a9ed0cf4ed"><source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg?v=b6c901906de3"><source media="(max-width: 640px)" srcset="./activity-mobile.svg?v=fc32d454ae7f"><img width="100%" src="./activity.svg?v=6f3644695146" alt="133 GitHub contributions · Feb 1, 2026 – Jan 1, 2027. Explore the interactive graph and calendar."></picture></a>
+<a href="https://sanwal7887535-bot.github.io/sanwal7887535-bot/#activity"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./activity-mobile-still.svg?v=301b6876dca1"><source media="(prefers-reduced-motion: reduce)" srcset="./activity-still.svg?v=5971a75f95f5"><source media="(max-width: 640px)" srcset="./activity-mobile.svg?v=8a1c473058b1"><img width="100%" src="./activity.svg?v=375b99afd4e9" alt="133 GitHub contributions · Feb 1, 2026 – Jan 2, 2027. Explore the interactive graph and calendar."></picture></a>
 </p>
 
 <details>
@@ -151,7 +151,7 @@ Choose a month for daily counts, or [open the interactive calendar ↗](https://
 <details>
 <summary><b>January 2027</b> · 0 contributions</summary>
 
-<p align="center"><img width="356" align="top" src="./assets/activity/01.svg?v=a76f28342cf0" alt="January 2027 calendar"> <img width="356" align="top" src="./assets/activity/01-days.svg?v=e04c5fd88171" alt="No contributions recorded"></p>
+<p align="center"><img width="356" align="top" src="./assets/activity/01.svg?v=54566cb7d4d5" alt="January 2027 calendar"> <img width="356" align="top" src="./assets/activity/01-days.svg?v=e04c5fd88171" alt="No contributions recorded"></p>
 
 </details>
 
@@ -236,8 +236,8 @@ Choose a month for daily counts, or [open the interactive calendar ↗](https://
 <summary>View all 12 months together</summary>
 
 <picture>
-<source media="(max-width: 640px)" srcset="./calendar-mobile.svg?v=547cd71d06c8">
-<img src="./calendar.svg?v=423f49e9ccbe" width="100%" alt="Daily contributions over 12 months. Darker orange indicates more contributions.">
+<source media="(max-width: 640px)" srcset="./calendar-mobile.svg?v=5d24203e0f56">
+<img src="./calendar.svg?v=90bd560bd463" width="100%" alt="Daily contributions over 12 months. Darker orange indicates more contributions.">
 </picture>
 
 </details>
